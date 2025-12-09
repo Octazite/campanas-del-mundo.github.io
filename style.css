@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Source Sans Pro', sans-serif;
+    background-color: #FDFD96;
+}
+section, header, nav, footer, div, aside {
+    box-sizing: border-box;
+}
+#cabeza {
+    width: 100%;
+    background-color: #999;
+    padding: 10px 0;
+}
+#menuPrincipal {
+    width: 100%;
+}
+.listaMenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+.itemMenu,
+.itemRed {
+    display: inline-block;
+    margin: 5px;
+}
+.linkMenu {
+    color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+    font-size: 18px;
+}
+.linkMenu:hover {
+    background-color: #555;
+    transition: 0.3s;
+}
+.redes {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+.tituloGrande {
+    text-align: center;
+    font-size: 32px;
+    margin: 20px 0;
+}
+.tituloMedio {
+    text-align: center;
+    font-size: 26px;
+}
+#seccionPrincipal,
+#seccion,
+#seccionNoticias,
+#seccionCreador {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+.parrafo,
+.parrafoTipo,
+.parrafoNoticia,
+.parrafoCreador {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.listaSimple li,
+.listaFunciones li,
+.listaOrdenada li,
+.listaTipo li {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+.contenedorImagen,
+.contenedorImagenTipo,
+.contenedorImagenNoticia {
+    text-align: center;
+    margin: 15px 0;
+}
+.imagenContenido,
+.imagenTipo,
+.imagenNoticia {
+    width: 70%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+.bloqueTipo {
+    bac
